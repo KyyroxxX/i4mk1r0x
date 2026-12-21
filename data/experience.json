@@ -1,0 +1,30 @@
+[
+  {
+    "company": "Global Servicios Generales, S.L.",
+    "icon": "fa-server",
+    "featured": true,
+    "period": "",
+    "es": {
+      "role": "Administrador de Sistemas y Soporte IT · Responsable único",
+      "desc": "Administración de Windows y Linux, cuentas y permisos, configuración de equipos y conectividad de red. Soporte a usuarios y continuidad del servicio, resolución de incidencias de hardware y software, mantenimiento preventivo, hardening básico, control de accesos y revisión de configuraciones."
+    },
+    "en": {
+      "role": "Systems Administrator & IT Support · Sole person in charge",
+      "desc": "Windows and Linux administration, accounts and permissions, workstation and network connectivity setup. User support and service continuity, hardware/software incident resolution, preventive maintenance, basic hardening, access control and configuration reviews."
+    }
+  },
+  {
+    "company": "Escola Nabí",
+    "icon": "fa-school",
+    "featured": false,
+    "period": "",
+    "es": {
+      "role": "Administrador de Sistemas y Soporte IT",
+      "desc": "Administración de sistemas, usuarios, red y permisos; coordinación de un equipo de dos personas y atención de incidencias. Desarrollo web corporativo (HTML, CSS, JavaScript, autenticación y WordPress) con comprobaciones de seguridad autorizadas y hardening."
+    },
+    "en": {
+      "role": "Systems Administrator & IT Support",
+      "desc": "Administration of systems, users, network and permissions; coordinating a team of two and handling incidents. Corporate web development (HTML, CSS, JavaScript, authentication and WordPress) with authorized security checks and hardening."
+    }
+  }
+]

@@ -4,11 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kyrox — Security Researcher</title>
+  <title>Alejandro De Luque (Kyrox) — Sistemas, Redes y Ciberseguridad</title>
+  <meta name="description" content="Portfolio de Alejandro De Luque (Kyrox): administración de sistemas, redes y ciberseguridad. eJPTv2, laboratorios de Active Directory, monitorización y AWS, y writeups de máquinas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alejandro De Luque (Kyrox) — Sistemas, Redes y Ciberseguridad">
+  <meta property="og:description" content="eJPTv2 · ASIR · laboratorios de Active Directory, monitorización y AWS · writeups de HackTheBox y TryHackMe.">
+  <meta property="og:url" content="https://i4mk1r0x.breakerxfixer.online/">
+  <meta property="og:image" content="https://i4mk1r0x.breakerxfixer.online/assets/profile.jpg">
+  <meta name="theme-color" content="#11111b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;600;800&family=Orbitron:wght@900&display=swap"
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;600;800&family=Orbitron:wght@900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;600;800&family=Orbitron:wght@900&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="assets/archlinux.svg">
   <!-- FontAwesome 6 for Reliable Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
@@ -1971,6 +1976,89 @@
     .hero-ctas { flex-wrap:wrap; justify-content:center; }
     .hero-ctas .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; }
     @media (max-width:600px) { .hero-availability { padding:0 1rem; font-size:.68rem; } .hero-ctas .btn { min-width: min(100%, 220px); } }
+
+    /* ── Proyectos estrella ── */
+    .star-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:2rem; }
+    .star-card { position:relative; display:flex; flex-direction:column; gap:1rem; padding:2.2rem; border:1px solid var(--border); border-radius:18px; background:linear-gradient(160deg, rgba(203,166,247,.08), rgba(17,17,27,.35) 55%); overflow:hidden; transition:transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+    .star-card::before { content:''; position:absolute; inset:0 0 auto 0; height:3px; background:linear-gradient(90deg, var(--accent), var(--accent-pink)); }
+    .star-card:hover { transform:translateY(-6px); border-color:var(--accent); box-shadow:0 18px 40px rgba(0,0,0,.35); }
+    .star-head { display:flex; align-items:center; gap:1rem; }
+    .star-ic { flex:none; width:52px; height:52px; display:grid; place-items:center; border-radius:14px; font-size:1.4rem; color:var(--accent); background:rgba(203,166,247,.12); border:1px solid var(--border); }
+    .star-num { margin-left:auto; font-family:'JetBrains Mono', monospace; font-size:.75rem; color:var(--text-dim); letter-spacing:.15em; }
+    .star-title { font-size:1.35rem; font-weight:700; line-height:1.2; }
+    .star-kind { font-family:'JetBrains Mono', monospace; font-size:.75rem; color:var(--accent); margin-top:.25rem; }
+    .star-desc { color:var(--text-dim); line-height:1.7; font-size:.98rem; }
+    .star-points { margin:0; padding-left:1.1rem; color:var(--text-dim); font-size:.92rem; line-height:1.65; }
+    .star-points li::marker { color:var(--accent-pink); }
+    .star-links { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:auto; padding-top:.4rem; }
+    .star-links a { font-family:'JetBrains Mono', monospace; font-size:.78rem; color:var(--accent); text-decoration:none; padding:.55rem 1rem; border:1px solid var(--border); border-radius:10px; transition:background .2s ease, border-color .2s ease; }
+    .star-links a:hover { background:rgba(203,166,247,.12); border-color:var(--accent); }
+    .star-links a.main { background:var(--accent); color:#11111b; border-color:var(--accent); font-weight:700; }
+
+    /* ── Progreso en vivo (CiberRuta) ── */
+    .cr-top { display:flex; flex-wrap:wrap; gap:1.2rem; margin-bottom:2rem; }
+    .cr-kpi { flex:1 1 150px; padding:1.3rem 1.5rem; border:1px solid var(--border); border-radius:14px; background:rgba(203,166,247,.05); }
+    .cr-kpi b { display:block; font-size:1.7rem; font-weight:800; color:var(--accent); line-height:1.1; }
+    .cr-kpi span { font-family:'JetBrains Mono', monospace; font-size:.7rem; color:var(--text-dim); text-transform:uppercase; letter-spacing:.08em; }
+    .cr-mods { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:1rem 2.5rem; }
+    .cr-mod-h { display:flex; justify-content:space-between; gap:1rem; font-size:.92rem; margin-bottom:.45rem; }
+    .cr-mod-h em { font-style:normal; font-family:'JetBrains Mono', monospace; font-size:.75rem; color:var(--text-dim); white-space:nowrap; }
+    .cr-bar { height:8px; border-radius:99px; background:rgba(255,255,255,.07); overflow:hidden; }
+    .cr-bar i { display:block; height:100%; border-radius:99px; background:linear-gradient(90deg, var(--accent), var(--accent-pink)); transition:width 1s ease; }
+    .cr-foot { margin-top:1.8rem; font-family:'JetBrains Mono', monospace; font-size:.72rem; color:var(--text-dim); }
+    .cr-foot a { color:var(--accent); }
+    .machine-diff-label { font-family:'JetBrains Mono', monospace; font-size:.68rem; color:var(--text-dim); margin-top:.35rem; }
+
+    /* ── Responsive ── */
+    img { max-width:100%; }
+    @media (max-width:1500px) {
+      #hero { flex-direction:column; justify-content:flex-start; gap:2.5rem; padding:7rem 2rem 4rem; }
+      .desktop-widgets { display:none; }
+      .terminal { position:relative; right:auto; top:auto; transform:none; width:100%; max-width:600px; }
+      .scroll-indicator { display:none; }
+    }
+    @media (max-width:1000px) {
+      .skills-grid, .machines-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+      .stats-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+      .certs-grid, .star-grid { grid-template-columns:minmax(0, 1fr); }
+      .cert-card, .cert-card.featured { grid-column:auto; min-width:0; }
+      .cert-info { min-width:0; }
+      .contact-inner { grid-template-columns:1fr; gap:3rem; }
+      .about-grid { grid-template-columns:1fr; justify-items:center; gap:2rem; }
+      .bar-center { display:none; }
+    }
+    @media (max-width:640px) {
+      section { padding:4rem 1.2rem; }
+      #hero { padding:5.5rem 1.2rem 3rem; gap:2rem; }
+      footer { padding:3rem 1.2rem; }
+      .skills-grid, .machines-grid, .projects-grid, .cr-mods { grid-template-columns:1fr; }
+      .stats-grid { gap:.8rem; }
+      .stat-card { padding:1.1rem .8rem; }
+      .cert-card { flex-direction:column; padding:1.5rem; gap:1rem; }
+      .skill-card, .machine-card { padding:1.5rem; }
+      .star-card { padding:1.5rem; }
+      .star-links a { flex:1 1 auto; text-align:center; }
+      nav { padding:.4rem .8rem; }
+      #nav-date, .sys-monitor, .tray-icon { display:none; }
+      .bar-right { gap:.7rem; }
+      .splash-content { width:100%; padding:0 1rem; }
+      .splash-logo { font-size:1.15rem; letter-spacing:.2em; }
+      .splash-text { font-size:.6rem; letter-spacing:.1em; }
+      .splash-loader { width:160px; }
+      .hero-glow { width:100%; max-width:100%; }
+      .hero-tag { justify-content:center; text-align:center; font-size:.68rem; }
+      .hero-ctas { gap:.7rem; width:100%; }
+      .hero-ctas .btn { flex:1 1 140px; min-width:0; padding:.75rem 1rem; }
+      .terminal-body { font-size:.68rem; overflow-x:auto; }
+      .t-line { white-space:pre-wrap; word-break:break-word; }
+      .section-divider { margin-bottom:2rem; }
+      .contact-link { word-break:break-all; }
+      .lang-card { width:calc(100% - 2rem); max-width:calc(100% - 2rem); box-sizing:border-box; padding:2rem 1.2rem; }
+      .lang-btn { width:100%; }
+      .cert-name, .cert-issuer, .cert-desc, .star-title, .machine-name { overflow-wrap:anywhere; }
+      .lang-options { flex-direction:column; }
+    }
+    @media (hover:none) { #cursor, #cursor-ring { display:none !important; } body, a, button, .btn { cursor:auto !important; } }
   </style>
 </head>
 
@@ -2001,7 +2089,7 @@
         <div class="nav-logo-icon"></div>
         KYROX
       </div>
-      <div style="font-size:0.75rem; color:var(--text-dim);">Thu Apr 15 16:41</div>
+      <div id="nav-date" style="font-size:0.75rem; color:var(--text-dim);"></div>
     </div>
     <div class="bar-center">
       <div class="ws-icon ghost"></div>
@@ -2062,7 +2150,7 @@
     </div>
 
     <div class="hero-content">
-      <div class="hero-tag" data-i18n="hero_tag">Security Researcher · Ethical Hacker</div>
+      <div class="hero-tag" data-i18n="hero_tag">Sistemas · Redes · Ciberseguridad</div>
       <h1 class="hero-name glitch-hover" style="font-size: clamp(2rem, 6vw, 4.5rem); margin-bottom: 0.5rem;">
         Alejandro De Luque
       </h1>
@@ -2079,7 +2167,7 @@
         <a href="https://www.linkedin.com/in/alejandro-de-luque-113530374/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero_cta_linkedin"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
         <a href="assets/CV_Alejandro_De_Luque.pdf" class="btn btn-secondary" download="CV_Alejandro_De_Luque.pdf"><i class="fa-solid fa-file-arrow-down"></i> CV / Resume</a>
       </div>
-      <p class="hero-availability"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> <span data-i18n="hero_availability">Estudiante de ASIR · eJPTv2 · Disponible para prácticas FCT</span></p>
+      <p class="hero-availability"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> <span data-i18n="hero_availability">ASIR (2.º curso) · eJPTv2 · Sistemas, redes y ciberseguridad</span></p>
     </div>
 
     <div class="terminal">
@@ -2116,19 +2204,21 @@
       </div>
       <div class="about-text fade-in">
         <p data-i18n="about_p1">
-          Soy <strong>Kyrox</strong>, un apasionado de la ciberseguridad con enfoque
-          en el hacking ético y la seguridad ofensiva. Actualmente cursando el
-          <strong>Grado Superior de ASIR</strong> (Administración de Sistemas Informáticos
-          en Red) mientras amplío mis conocimientos en pentesting y análisis forense.
+          Soy <strong>Alejandro (Kyrox)</strong>, estudiante de <strong>2.º de ASIR</strong>
+          con experiencia real como administrador de sistemas y soporte IT. Me muevo entre la
+          administración Windows/Linux, las redes y la ciberseguridad, y me gusta entender
+          cada capa, desde la red hasta la aplicación.
         </p>
         <p data-i18n="about_p2">
-          Certificado con el <strong>eJPT (eLearnSecurity Junior Penetration Tester)</strong>,
-          una acreditación que valida mis habilidades en reconocimiento, explotación
-          de vulnerabilidades y post-explotación en entornos reales.
+          Tengo la certificación <strong>eJPTv2</strong> y practico en laboratorios autorizados
+          (Hack The Box, TryHackMe) documentando cada máquina en writeups. Del lado defensivo
+          construyo laboratorios de <strong>Active Directory</strong>, <strong>monitorización</strong>
+          y <strong>seguridad cloud en AWS</strong>.
         </p>
         <p data-i18n="about_p3">
-          Mi objetivo es dominar cada capa de los sistemas, desde la red hasta la
-          aplicación, para comprender y neutralizar las amenazas antes de que ocurran.
+          Trato cada proyecto como un laboratorio: lo construyo, lo endurezco, lo documento y
+          dejo por escrito las herramientas y lo aprendido. Mi objetivo es crecer hacia
+          ciberseguridad defensiva y cloud, con una base sólida de sistemas y redes.
         </p>
       </div>
     </div>
@@ -2137,13 +2227,13 @@
     <div class="stats-grid reveal">
       <div class="stat-card">
         <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
-        <div class="stat-num">1</div>
-        <div class="stat-label" data-i18n="stat_cert">Certificación eJPT</div>
+        <div class="stat-num">eJPTv2</div>
+        <div class="stat-label" data-i18n="stat_cert">Certificación obtenida</div>
       </div>
       <div class="stat-card">
         <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
         <div class="stat-num">ASIR</div>
-        <div class="stat-label" data-i18n="stat_asir">Grado Superior cursando</div>
+        <div class="stat-label" data-i18n="stat_asir">Grado Superior · 2.º curso</div>
       </div>
       <div class="stat-card">
         <div class="stat-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
@@ -2156,6 +2246,16 @@
         <div class="stat-label" data-i18n="stat_curiosity">Curiosidad técnica</div>
       </div>
     </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="section-label" data-i18n="exp_label">Experience</div>
+    <h2 class="section-title glitch-hover" data-i18n="exp_title">Experiencia</h2>
+    <div class="section-divider"></div>
+
+    <!-- Se rellena desde data/experience.json (edita ese archivo para añadir o cambiar puestos) -->
+    <div class="certs-grid" id="exp-grid"></div>
   </section>
 
   <!-- Skills -->
@@ -2237,7 +2337,40 @@
           <span class="tag" data-i18n="tag_automation">Automation</span>
         </div>
       </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i class="fa-brands fa-aws"></i></div>
+        <div class="skill-name" data-i18n="skill_cloud_name">Cloud Security (AWS)</div>
+        <div class="skill-desc" data-i18n="skill_cloud_desc">Arquitectura segmentada en AWS con mínimo privilegio, auditoría y
+          automatización de la infraestructura como código.</div>
+        <div class="skill-tags">
+          <span class="tag">VPC</span>
+          <span class="tag">IAM</span>
+          <span class="tag">CloudTrail</span>
+          <span class="tag">CloudWatch</span>
+          <span class="tag">Terraform</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="skill-name" data-i18n="skill_mon_name">Monitorización & Detección</div>
+        <div class="skill-desc" data-i18n="skill_mon_desc">Métricas, dashboards y detección de amenazas para ver qué ocurre en
+          sistemas y redes y reaccionar a tiempo.</div>
+        <div class="skill-tags">
+          <span class="tag">Wazuh</span>
+          <span class="tag">Prometheus</span>
+          <span class="tag">Grafana</span>
+          <span class="tag">Suricata</span>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <!-- Progreso en vivo desde CiberRuta (data/ciberruta.json). Oculto hasta que exista el archivo. -->
+  <section id="cr-live" hidden>
+    <div class="section-label" data-i18n="cr_label">Live progress</div>
+    <h2 class="section-title glitch-hover" data-i18n="cr_title">Lo que estoy estudiando</h2>
+    <div class="section-divider"></div>
+    <div id="cr-box"></div>
   </section>
 
   <!-- Certs -->
@@ -2250,8 +2383,8 @@
       <div class="cert-card featured fade-in">
         <div class="cert-badge"><i class="fa-solid fa-shield-halved"></i></div>
         <div class="cert-info">
-          <div class="cert-name">eJPT — eLearnSecurity Junior Penetration Tester</div>
-          <div class="cert-issuer" data-i18n="cert_ejpt_issuer">eLearnSecurity / INE · Certificado</div>
+          <div class="cert-name">eJPTv2 — eLearnSecurity Junior Penetration Tester</div>
+          <div class="cert-issuer" data-i18n="cert_ejpt_issuer">INE Security (eLearnSecurity) · Certificado</div>
           <div class="cert-desc" data-i18n="cert_ejpt_desc">
             Certificación de nivel de entrada en penetration testing que valida habilidades prácticas
             en reconocimiento, escaneo de redes, explotación de vulnerabilidades y
@@ -2263,7 +2396,7 @@
         <div class="cert-badge"><i class="fa-solid fa-microchip"></i></div>
         <div class="cert-info">
           <div class="cert-name" data-i18n="cert_smr_name">SMR — Sistemas Microinformáticos y Redes</div>
-          <div class="cert-issuer" data-i18n="cert_smr_issuer">Grado Medio · Completado</div>
+          <div class="cert-issuer" data-i18n="cert_smr_issuer">Institut Poblenou ECAIB · 2023 – 2025 · Mejor expediente 2023–2024</div>
           <div class="cert-desc" data-i18n="cert_smr_desc">
             Formación técnica base en hardware, montaje de equipos, redes locales,
             administración de sistemas operativos y servicios microinformáticos.
@@ -2274,7 +2407,7 @@
         <div class="cert-badge"><i class="fa-solid fa-graduation-cap"></i></div>
         <div class="cert-info">
           <div class="cert-name" data-i18n="cert_asir_name">ASIR — Administración de Sistemas Informáticos en Red</div>
-          <div class="cert-issuer" data-i18n="cert_asir_issuer">Formación Profesional · En curso</div>
+          <div class="cert-issuer" data-i18n="cert_asir_issuer">Escola Palcam · 2025 – actualidad (2.º curso)</div>
           <div class="cert-desc" data-i18n="cert_asir_desc">
             Grado Superior en administración de sistemas, redes, virtualización,
             seguridad y servicios en la nube.
@@ -2285,7 +2418,7 @@
         <div class="cert-badge"><i class="fa-solid fa-skull-crossbones"></i></div>
         <div class="cert-info">
           <div class="cert-name" data-i18n="cert_ctf_name">CTF Player & Lab Practitioner</div>
-          <div class="cert-issuer">HackTheBox · TryHackMe · PicoCTF</div>
+          <div class="cert-issuer">Hack The Box VIP+ · TryHackMe Advanced Labs · PicoCTF</div>
           <div class="cert-desc" data-i18n="cert_ctf_desc">
             Participación activa en plataformas de práctica y competiciones
             de ciberseguridad a nivel global.
@@ -2310,10 +2443,19 @@
     </div>
   </section>
 
+  <!-- Star projects -->
+  <section id="star">
+    <div class="section-label" data-i18n="star_label">Star projects</div>
+    <h2 class="section-title glitch-hover" data-i18n="star_title">Proyectos estrella</h2>
+    <div class="section-divider"></div>
+    <p class="projects-intro" data-i18n="star_intro">Los cuatro proyectos que mejor enseñan cómo trabajo: arquitectura, seguridad, documentación y producto terminado.</p>
+    <div class="star-grid" id="star-grid"></div>
+  </section>
+
   <!-- Projects -->
   <section id="projects">
     <div class="section-label" data-i18n="projects_label">Projects</div>
-    <h2 class="section-title glitch-hover" data-i18n="projects_title">Proyectos Destacados</h2>
+    <h2 class="section-title glitch-hover" data-i18n="projects_title">Más proyectos</h2>
     <div class="section-divider"></div>
 
     <p class="projects-intro" data-i18n="projects_intro">Proyectos reales, laboratorios y herramientas. Esta sección se actualiza automáticamente desde mis repositorios públicos de GitHub.</p>
@@ -2416,7 +2558,7 @@
   <!-- Footer -->
   <footer>
     <div class="footer-copy" data-i18n="footer_copy">
-      © 2025 <span>Kyrox</span> — Todos los derechos reservados
+      © 2026 <span>Kyrox</span> — Todos los derechos reservados
     </div>
     <div class="footer-status">
       <span class="status-dot"></span>
@@ -2447,23 +2589,33 @@
     // ── Translation System ──
     const translations = {
       en: {
-        hero_tag: "Security Researcher · Ethical Hacker",
+        hero_tag: "Systems · Networking · Cybersecurity",
         hero_aka: "aka Kyrox",
         hero_subtitle: '<span class="highlight">Cybersecurity</span> & Arch Linux enjoyer',
         hero_cta_contact: "Contact Me",
         hero_cta_explore: "Explore Docs",
         hero_cta_github: "View GitHub",
         hero_cta_linkedin: "LinkedIn",
-        hero_availability: "ASIR student · eJPTv2 · Open to FCT internships",
+        hero_availability: "ASIR (2nd year) · eJPTv2 · Systems, networking and cybersecurity",
         about_label: "About me",
         about_title: "About me",
-        about_p1: "I'm <strong>Kyrox</strong>, an ASIR student focused on systems, networking and cybersecurity. I build hands-on labs and personal projects to strengthen my skills in Linux, infrastructure and security testing.", 
-        about_p2: "I hold the <strong>eJPTv2</strong> certification and practise through authorized pentesting labs and documented writeups. I'm currently looking for an <strong>FCT internship</strong> where I can contribute, learn and grow in an IT team.",
-        about_p3: "My interests include Linux and Windows administration, networking, monitoring and security automation. I approach projects as learning labs and document what I build, the tools used and the lessons learned.",
-        stat_cert: "eJPT Certification",
-        stat_asir: "Higher Degree Student",
+        about_p1: "I'm <strong>Alejandro (Kyrox)</strong>, a 2nd-year <strong>ASIR</strong> student with real experience as a systems administrator and IT support. I work across Windows/Linux administration, networking and cybersecurity, and I like understanding every layer, from the network up to the application.",
+        about_p2: "I hold the <strong>eJPTv2</strong> certification and practise in authorized labs (Hack The Box, TryHackMe), documenting each machine in a writeup. On the defensive side I build <strong>Active Directory</strong>, <strong>monitoring</strong> and <strong>AWS cloud security</strong> labs.",
+        about_p3: "I treat every project as a lab: I build it, harden it, document it and write down the tools and lessons learned. My goal is to grow towards defensive security and cloud, on a solid systems and networking foundation.",
+        stat_cert: "Certification earned",
+        stat_asir: "Higher Degree · 2nd year",
         stat_ctf: "Active Competitor",
         stat_curiosity: "Technical Curiosity",
+        exp_label: "Experience",
+        exp_title: "Experience",
+        exp1_role: "Systems Administrator & IT Support · Sole person in charge",
+        exp1_desc: "Windows and Linux administration, accounts and permissions, workstation and network connectivity setup. User support and service continuity, hardware/software incident resolution, preventive maintenance, basic hardening, access control and configuration reviews.",
+        exp2_role: "Systems Administrator & IT Support",
+        exp2_desc: "Administration of systems, users, network and permissions; coordinating a team of two and handling incidents. Corporate web development (HTML, CSS, JavaScript, authentication and WordPress) with authorized security checks and hardening.",
+        skill_cloud_name: "Cloud Security (AWS)",
+        skill_cloud_desc: "Segmented AWS architecture with least privilege, auditing and infrastructure as code.",
+        skill_mon_name: "Monitoring & Detection",
+        skill_mon_desc: "Metrics, dashboards and threat detection to see what happens across systems and networks and react in time.",
         skills_label: "Skills",
         skills_title: "Skills",
         skill_recon_name: "Reconnaissance & OSINT",
@@ -2482,13 +2634,13 @@
         tag_automation: "Automation",
         certs_label: "Certifications",
         certs_title: "Education",
-        cert_ejpt_issuer: "eLearnSecurity / INE · Certified",
+        cert_ejpt_issuer: "INE Security (eLearnSecurity) · Certified",
         cert_ejpt_desc: "Entry-level penetration testing certification validating practical skills in reconnaissance, network scanning, exploitation, and post-exploitation.",
         cert_smr_name: "SMR — Microcomputer Systems and Networks",
-        cert_smr_issuer: "Middle Degree · Completed",
+        cert_smr_issuer: "Institut Poblenou ECAIB · 2023 – 2025 · Best academic record 2023–2024",
         cert_smr_desc: "Technical foundation in hardware, equipment assembly, local networks, OS administration, and microcomputer services.",
         cert_asir_name: "ASIR — Network Computer Systems Administration",
-        cert_asir_issuer: "Vocational Training · Ongoing",
+        cert_asir_issuer: "Escola Palcam · 2025 – present (2nd year)",
         cert_asir_desc: "Higher Degree in systems administration, networking, virtualization, security, and cloud services.",
         cert_ctf_name: "CTF Player & Lab Practitioner",
         cert_ctf_desc: "Active participation in practice platforms and global cybersecurity competitions.",
@@ -2498,8 +2650,13 @@
         read_writeup: "READ WRITEUP",
         scroll_text: "SCROLL",
         projects_label: "Projects",
-        projects_title: "Featured Projects",
-        projects_intro: "Real projects, labs and tools. This section automatically updates from my public GitHub repositories.",
+        projects_title: "More projects",
+        star_label: "Star projects",
+        star_title: "Star projects",
+        star_intro: "The four projects that best show how I work: architecture, security, documentation and a finished product.",
+        cr_label: "Live progress",
+        cr_title: "What I am studying",
+        projects_intro: "Labs and tools. This section updates automatically from my public GitHub repositories.",
         projects_all: "View all my GitHub repositories ↗",
         project_live: "Live",
         project_desc: "Platform dedicated to learning offensive cybersecurity. Includes detailed guides, practical challenges, and a community focused on mutual growth.",
@@ -2511,7 +2668,7 @@
         writeup_official: "Official Writeups: BreakerFixer",
         contact_label: "Contact",
         contact_title: "Contact",
-        contact_p1: "Have a security project in mind, want to collaborate, or just connect? I'm open to opportunities in pentesting, internships, and cybersecurity projects.",
+        contact_p1: "Have a project in mind, want to collaborate, or just connect? I'm open to opportunities in systems, networking and cybersecurity (SOC, cloud, infrastructure).",
         form_name: "Name",
         form_name_placeholder: "Your name",
         form_email: "Email",
@@ -2519,30 +2676,40 @@
         form_msg: "Message",
         form_msg_placeholder: "Tell me about your proposal...",
         form_submit: "▸ Send message",
-        footer_copy: "© 2025 <span>Kyrox</span> — All rights reserved",
+        footer_copy: "© 2026 <span>Kyrox</span> — All rights reserved",
         footer_status: "Available for projects",
         term_whoami: "kyrox (offensive security / pentesting)",
         term_report: "report saved → ./report.txt",
         term_access: "access granted"
       },
       es: {
-        hero_tag: "Security Researcher · Ethical Hacker",
+        hero_tag: "Sistemas · Redes · Ciberseguridad",
         hero_aka: "aka Kyrox",
         hero_subtitle: '<span class="highlight">Ciberseguridad</span> & Arch Linux enjoyer',
         hero_cta_contact: "Contactar",
         hero_cta_explore: "Explorar docs",
         hero_cta_github: "Ver GitHub",
         hero_cta_linkedin: "LinkedIn",
-        hero_availability: "Estudiante de ASIR · eJPTv2 · Disponible para prácticas FCT",
+        hero_availability: "ASIR (2.º curso) · eJPTv2 · Sistemas, redes y ciberseguridad",
         about_label: "About me",
         about_title: "Sobre mí",
-        about_p1: "Soy <strong>Kyrox</strong>, estudiante de ASIR orientado a sistemas, redes y ciberseguridad. Desarrollo laboratorios y proyectos propios para reforzar mis conocimientos de Linux, infraestructura y pruebas de seguridad.",
-        about_p2: "Tengo la certificación <strong>eJPTv2</strong> y practico mediante laboratorios de pentesting autorizados y writeups documentados. Actualmente busco unas <strong>prácticas FCT</strong> donde aportar, aprender y crecer dentro de un equipo IT.",
-        about_p3: "Me interesan la administración de Linux y Windows, las redes, la monitorización y la automatización de seguridad. Trato mis proyectos como laboratorios de aprendizaje y documento lo construido, las herramientas y lo aprendido.",
-        stat_cert: "Certificación eJPT",
-        stat_asir: "Grado Superior cursando",
+        about_p1: "Soy <strong>Alejandro (Kyrox)</strong>, estudiante de <strong>2.º de ASIR</strong> con experiencia real como administrador de sistemas y soporte IT. Me muevo entre la administración Windows/Linux, las redes y la ciberseguridad, y me gusta entender cada capa, desde la red hasta la aplicación.",
+        about_p2: "Tengo la certificación <strong>eJPTv2</strong> y practico en laboratorios autorizados (Hack The Box, TryHackMe) documentando cada máquina en writeups. Del lado defensivo construyo laboratorios de <strong>Active Directory</strong>, <strong>monitorización</strong> y <strong>seguridad cloud en AWS</strong>.",
+        about_p3: "Trato cada proyecto como un laboratorio: lo construyo, lo endurezco, lo documento y dejo por escrito las herramientas y lo aprendido. Mi objetivo es crecer hacia ciberseguridad defensiva y cloud, con una base sólida de sistemas y redes.",
+        stat_cert: "Certificación obtenida",
+        stat_asir: "Grado Superior · 2.º curso",
         stat_ctf: "Competidor activo",
         stat_curiosity: "Curiosidad técnica",
+        exp_label: "Experience",
+        exp_title: "Experiencia",
+        exp1_role: "Administrador de Sistemas y Soporte IT · Responsable único",
+        exp1_desc: "Administración de Windows y Linux, cuentas y permisos, configuración de equipos y conectividad de red. Soporte a usuarios y continuidad del servicio, resolución de incidencias de hardware y software, mantenimiento preventivo, hardening básico, control de accesos y revisión de configuraciones.",
+        exp2_role: "Administrador de Sistemas y Soporte IT",
+        exp2_desc: "Administración de sistemas, usuarios, red y permisos; coordinación de un equipo de dos personas y atención de incidencias. Desarrollo web corporativo (HTML, CSS, JavaScript, autenticación y WordPress) con comprobaciones de seguridad autorizadas y hardening.",
+        skill_cloud_name: "Cloud Security (AWS)",
+        skill_cloud_desc: "Arquitectura segmentada en AWS con mínimo privilegio, auditoría y automatización de la infraestructura como código.",
+        skill_mon_name: "Monitorización & Detección",
+        skill_mon_desc: "Métricas, dashboards y detección de amenazas para ver qué ocurre en sistemas y redes y reaccionar a tiempo.",
         skills_label: "Skills",
         skills_title: "Habilidades",
         skill_recon_name: "Reconocimiento & OSINT",
@@ -2561,13 +2728,13 @@
         tag_automation: "Automatización",
         certs_label: "Certifications",
         certs_title: "Formación",
-        cert_ejpt_issuer: "eLearnSecurity / INE · Certificado",
+        cert_ejpt_issuer: "INE Security (eLearnSecurity) · Certificado",
         cert_ejpt_desc: "Certificación de nivel de entrada en penetration testing que valida habilidades prácticas en reconocimiento, escaneo de redes, explotación de vulnerabilidades y post-explotación.",
         cert_smr_name: "SMR — Sistemas Microinformáticos y Redes",
-        cert_smr_issuer: "Grado Medio · Completado",
+        cert_smr_issuer: "Institut Poblenou ECAIB · 2023 – 2025 · Mejor expediente 2023–2024",
         cert_smr_desc: "Formación técnica base en hardware, montaje de equipos, redes locales, administración de sistemas operativos y servicios microinformáticos.",
         cert_asir_name: "ASIR — Administración de Sistemas Informáticos en Red",
-        cert_asir_issuer: "Formación Profesional · En curso",
+        cert_asir_issuer: "Escola Palcam · 2025 – actualidad (2.º curso)",
         cert_asir_desc: "Grado Superior en administración de sistemas, redes, virtualización, seguridad y servicios en la nube.",
         cert_ctf_name: "CTF Player & Lab Practitioner",
         cert_ctf_desc: "Participación activa en plataformas de práctica y competiciones de ciberseguridad a nivel global.",
@@ -2577,8 +2744,13 @@
         read_writeup: "LEER WRITEUP",
         scroll_text: "BAJAR",
         projects_label: "Projects",
-        projects_title: "Proyectos Destacados",
-        projects_intro: "Proyectos reales, laboratorios y herramientas. Esta sección se actualiza automáticamente desde mis repositorios públicos de GitHub.",
+        projects_title: "Más proyectos",
+        star_label: "Star projects",
+        star_title: "Proyectos estrella",
+        star_intro: "Los cuatro proyectos que mejor enseñan cómo trabajo: arquitectura, seguridad, documentación y producto terminado.",
+        cr_label: "Live progress",
+        cr_title: "Lo que estoy estudiando",
+        projects_intro: "Laboratorios y herramientas. Esta sección se actualiza automáticamente desde mis repositorios públicos de GitHub.",
         projects_all: "Ver todos mis repositorios en GitHub ↗",
         project_live: "Live",
         project_desc: "Plataforma dedicada al aprendizaje de ciberseguridad ofensiva. Incluye guías detalladas, retos prácticos y una comunidad enfocada en el crecimiento mutuo en el sector.",
@@ -2590,7 +2762,7 @@
         writeup_official: "Writeups Oficiales: BreakerFixer",
         contact_label: "Contact",
         contact_title: "Contacto",
-        contact_p1: "¿Tienes un proyecto de seguridad en mente, quieres colaborar o simplemente conectar? Estoy abierto a oportunidades en pentesting, prácticas y proyectos de ciberseguridad.",
+        contact_p1: "¿Tienes un proyecto en mente, quieres colaborar o simplemente conectar? Estoy abierto a oportunidades en sistemas, redes y ciberseguridad (SOC, cloud, infraestructura).",
         form_name: "Nombre",
         form_name_placeholder: "Tu nombre",
         form_email: "Email",
@@ -2598,7 +2770,7 @@
         form_msg: "Mensaje",
         form_msg_placeholder: "Cuéntame tu propuesta...",
         form_submit: "▸ Enviar mensaje",
-        footer_copy: "© 2025 <span>Kyrox</span> — Todos los derechos reservados",
+        footer_copy: "© 2026 <span>Kyrox</span> — Todos los derechos reservados",
         footer_status: "Disponible para proyectos",
         term_whoami: "kyrox (seguridad ofensiva / pentesting)",
         term_report: "reporte guardado → ./report.txt",
@@ -2635,7 +2807,7 @@
       });
 
       // Update document title if needed
-      document.title = lang === 'es' ? 'Kyrox — Investigador de Seguridad' : 'Kyrox — Security Researcher';
+      document.title = lang === 'es' ? 'Alejandro De Luque (Kyrox) — Sistemas, Redes y Ciberseguridad' : 'Alejandro De Luque (Kyrox) — Systems, Networking & Cybersecurity';
 
       // Reset Terminal
       typeTerminal();
@@ -2643,8 +2815,9 @@
       // Close modal
       document.getElementById('lang-modal').classList.remove('active');
       
-      // Re-render machines to update labels
+      // Re-render dynamic sections to update labels
       renderMachines();
+      if (typeof renderExperience === 'function') { renderExperience(); renderStar(); renderCiberRuta(); }
     }
 
     function openLangModal() {
@@ -2691,7 +2864,7 @@
     window.addEventListener('scroll', () => {
       const windowHeight = document.documentElement.scrollHeight - window.innerHeight;
       const progress = (window.scrollY / windowHeight) * 100;
-      scrollProgress.style.width = `${progress}%`;
+      if (scrollProgress) scrollProgress.style.width = `${progress}%`;
     });
 
     // Reactive Cursor
@@ -2824,32 +2997,39 @@
 
       // Machines Section Configuration
       const machinesGrid = document.getElementById('machines-grid');
-      const machines = [
-        { name: 'Keeper', platform: 'HACKTHEBOX', difficulty: 2, file: 'keeper/keeper.md', type: 'green' },
-        { name: 'Nibbles', platform: 'HACKTHEBOX', difficulty: 1, file: 'nibbles/nibbles.md', type: 'green' },
-        { name: 'Lame', platform: 'HACKTHEBOX', difficulty: 1, file: 'lame/lame.md', type: 'green' },
-        { name: 'Anonymous', platform: 'TRYHACKME', difficulty: 2, file: 'anonymous/anonymous.md', type: 'orange' },
-        { name: 'GoldenEye', platform: 'TRYHACKME', difficulty: 3, file: 'goldeneye/goldeneye.md', type: 'orange' },
-        { name: 'Cybercrafted', platform: 'TRYHACKME', difficulty: 4, file: 'cybercrafted/cybercrafted.md', type: 'red' }
+      // Lista de respaldo. La lista real se lee de la carpeta writeups/ del repositorio:
+      // para añadir una máquina basta con subir writeups/<nombre>/<nombre>.md con las líneas
+      // "# 🧠 Machine Name: X", "- **Platform:** ..." y "- **Difficulty:** Easy|Medium|Hard|Insane".
+      let machines = [
+        { name: 'Keeper', platform: 'HACKTHEBOX', level: 'Easy', file: 'keeper/keeper.md' },
+        { name: 'Nibbles', platform: 'HACKTHEBOX', level: 'Easy', file: 'nibbles/nibbles.md' },
+        { name: 'Lame', platform: 'HACKTHEBOX', level: 'Easy', file: 'lame/lame.md' },
+        { name: 'Anonymous', platform: 'TRYHACKME', level: 'Medium', file: 'anonymous/anonymous.md' },
+        { name: 'GoldenEye', platform: 'TRYHACKME', level: 'Medium', file: 'goldeneye/goldeneye.md' },
+        { name: 'Cybercrafted', platform: 'TRYHACKME', level: 'Hard', file: 'cybercrafted/cybercrafted.md' }
       ];
+      const DIFF = { easy: [1, 'green'], medium: [2, 'orange'], hard: [3, 'red'], insane: [4, 'red'] };
+      const escHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 
       function renderMachines() {
         machinesGrid.innerHTML = machines.map(m => {
-          const bars = Array(4).fill(0).map((_, i) => 
-            `<div class="diff-bar ${i < m.difficulty ? 'active ' + m.type : ''}"></div>`
+          const [n, type] = DIFF[String(m.level || '').toLowerCase()] || [0, ''];
+          const bars = Array(4).fill(0).map((_, i) =>
+            `<div class="diff-bar ${i < n ? 'active ' + type : ''}"></div>`
           ).join('');
 
           return `
             <div class="machine-card">
               <div class="machine-card-header">
-                <span class="machine-platform">${m.platform}</span>
+                <span class="machine-platform">${escHtml(m.platform)}</span>
                 <div class="machine-difficulty">
                   ${bars}
                 </div>
               </div>
-              <div class="machine-name">${m.name}</div>
+              <div class="machine-name">${escHtml(m.name)}</div>
+              ${m.level ? `<div class="machine-diff-label">${escHtml(m.level)}${m.os ? ' · ' + escHtml(m.os) : ''}</div>` : ''}
               <div class="machine-footer">
-                <a href="writeup.html?file=${m.file}" target="_blank" class="writeup-link">
+                <a href="writeup.html?file=${encodeURI(m.file)}" target="_blank" class="writeup-link">
                   <span data-i18n="read_writeup">${translations[currentLang || 'en'].read_writeup}</span>
                   <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
@@ -2861,6 +3041,148 @@
 
       renderMachines();
 
+      // Lee la carpeta writeups/ del repo (API de GitHub) y los datos de cada writeup.
+      async function loadMachines() {
+        const CACHE = 'kyrox-machines-v1';
+        try {
+          const cached = JSON.parse(sessionStorage.getItem(CACHE) || 'null');
+          if (cached && cached.length) { machines = cached; renderMachines(); return; }
+        } catch (e) { /* sin caché */ }
+        try {
+          const res = await fetch('https://api.github.com/repos/KyyroxxX/i4mk1r0x/contents/writeups', { headers: { 'Accept': 'application/vnd.github+json' } });
+          if (!res.ok) throw new Error('GitHub API ' + res.status);
+          const dirs = (await res.json()).filter(item => item.type === 'dir').map(item => item.name);
+          const known = Object.fromEntries(machines.map(m => [m.file.split('/')[0], m]));
+          const field = (text, label) => (text.match(new RegExp('\\*\\*' + label + ':\\*\\*\\s*(.+)', 'i')) || [])[1]?.trim();
+          const list = (await Promise.all(dirs.map(async dir => {
+            const file = `${dir}/${dir}.md`;
+            const base = known[dir] || { name: dir.charAt(0).toUpperCase() + dir.slice(1), platform: '', level: '', file };
+            try {
+              const r = await fetch(`writeups/${file}`);
+              if (!r.ok) return known[dir] || null;
+              const text = (await r.text()).slice(0, 1500);
+              const title = (text.match(/^#\s*(?:[^\w\s]+\s*)?(?:Machine Name:\s*)?(.+)$/mi) || [])[1]?.trim();
+              const platform = field(text, 'Platform');
+              return {
+                name: title || base.name,
+                platform: platform ? platform.replace(/\s+/g, '').toUpperCase() : base.platform,
+                level: field(text, 'Difficulty') || base.level,
+                os: field(text, 'OS') || '',
+                file
+              };
+            } catch (e) { return known[dir] || null; }
+          }))).filter(Boolean);
+          if (list.length) {
+            const rank = m => (DIFF[String(m.level).toLowerCase()] || [9])[0];
+            machines = list.sort((a, b) => a.platform.localeCompare(b.platform) || rank(a) - rank(b) || a.name.localeCompare(b.name));
+            try { sessionStorage.setItem(CACHE, JSON.stringify(machines)); } catch (e) { /* lleno */ }
+            renderMachines();
+          }
+        } catch (error) { console.warn('Machines:', error); }
+      }
+      loadMachines();
+
+      // ── Experiencia (data/experience.json) ──
+      let experience = [
+        { company: 'Global Servicios Generales, S.L.', icon: 'fa-server', featured: true,
+          es: { role: 'Administrador de Sistemas y Soporte IT · Responsable único', desc: 'Administración de Windows y Linux, cuentas y permisos, configuración de equipos y conectividad de red. Soporte a usuarios y continuidad del servicio, resolución de incidencias de hardware y software, mantenimiento preventivo, hardening básico, control de accesos y revisión de configuraciones.' },
+          en: { role: 'Systems Administrator & IT Support · Sole person in charge', desc: 'Windows and Linux administration, accounts and permissions, workstation and network connectivity setup. User support and service continuity, hardware/software incident resolution, preventive maintenance, basic hardening, access control and configuration reviews.' } },
+        { company: 'Escola Nabí', icon: 'fa-school',
+          es: { role: 'Administrador de Sistemas y Soporte IT', desc: 'Administración de sistemas, usuarios, red y permisos; coordinación de un equipo de dos personas y atención de incidencias. Desarrollo web corporativo (HTML, CSS, JavaScript, autenticación y WordPress) con comprobaciones de seguridad autorizadas y hardening.' },
+          en: { role: 'Systems Administrator & IT Support', desc: 'Administration of systems, users, network and permissions; coordinating a team of two and handling incidents. Corporate web development (HTML, CSS, JavaScript, authentication and WordPress) with authorized security checks and hardening.' } }
+      ];
+      function renderExperience() {
+        const grid = document.getElementById('exp-grid'); if (!grid) return;
+        const lang = currentLang || 'en';
+        grid.innerHTML = experience.map(job => {
+          const t = job[lang] || job.es || job.en || {};
+          return `<div class="cert-card ${job.featured ? 'featured' : ''}">
+            <div class="cert-badge"><i class="fa-solid ${escHtml(job.icon || 'fa-briefcase')}"></i></div>
+            <div class="cert-info">
+              <div class="cert-name">${escHtml(job.company)}</div>
+              <div class="cert-issuer">${escHtml(t.role)}${job.period ? ' · ' + escHtml(job.period) : ''}</div>
+              <div class="cert-desc">${escHtml(t.desc)}</div>
+            </div>
+          </div>`;
+        }).join('');
+      }
+      renderExperience();
+      fetch('data/experience.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(data => {
+        if (Array.isArray(data) && data.length) { experience = data; renderExperience(); }
+      }).catch(() => {});
+
+      // ── Proyectos estrella ──
+      const starProjects = [
+        { icon: 'fa-solid fa-industry', title: 'Damm KnowledgeOps', repo: 'https://github.com/KyyroxxX/damm-knowledgeops',
+          tags: ['AWS Bedrock', 'RAG', 'Lambda · FastAPI', 'Cognito', 'DynamoDB', 'Next.js', 'Terraform'],
+          es: { kind: 'Reto MetròpolisFPLab · Damm', desc: 'Propuesta y arquitectura de una plataforma serverless en AWS para gestionar el conocimiento industrial de planta: formación de operarios, resolución guiada de incidencias y un asistente que responde citando el procedimiento aprobado.',
+                points: ['RAG con Amazon Bedrock que se abstiene y escala a una persona en intervenciones críticas', 'Diseño zero trust con Cognito, API Gateway y mínimo privilegio', 'Solo datos sintéticos: ningún dato real de la empresa'] },
+          en: { kind: 'MetròpolisFPLab challenge · Damm', desc: 'Proposal and architecture for a serverless AWS platform that manages industrial plant knowledge: operator training, guided incident troubleshooting and an assistant that answers by quoting the approved procedure.',
+                points: ['Amazon Bedrock RAG that abstains and escalates to a human on safety-critical work', 'Zero-trust design with Cognito, API Gateway and least privilege', 'Synthetic data only: no real company data'] } },
+        { icon: 'fa-brands fa-aws', title: 'Weather Report Solutions', repo: 'https://github.com/KyyroxxX/Cloud-Proyect-Weather-Report',
+          tags: ['AWS VPC · EC2 · S3', 'Wazuh', 'Suricata', 'CIS Level 1', 'Trivy · Semgrep · Checkov', 'GitHub Actions'],
+          es: { kind: 'Arquitectura cloud segura · AWS', desc: 'Entorno de producción simulado de una plataforma SaaS en AWS (eu-west-1): red segmentada, servidores Linux bastionados, monitorización centralizada y un pipeline DevSecOps que escanea cada cambio.',
+                points: ['SIEM con Wazuh y detección de red con Suricata', 'Hardening CIS Level 1, Fail2ban y UFW', 'CI/CD con Gitleaks, Semgrep, Trivy y Checkov, y control de costes'] },
+          en: { kind: 'Secure cloud architecture · AWS', desc: 'Simulated production environment for a SaaS platform on AWS (eu-west-1): segmented network, hardened Linux servers, centralized monitoring and a DevSecOps pipeline that scans every change.',
+                points: ['SIEM with Wazuh and network detection with Suricata', 'CIS Level 1 hardening, Fail2ban and UFW', 'CI/CD with Gitleaks, Semgrep, Trivy and Checkov, plus cost control'] } },
+        { icon: 'fa-solid fa-route', title: 'CiberRuta', repo: 'https://github.com/KyyroxxX/ciberruta', live: 'https://kyyroxxx.github.io/ciberruta/',
+          tags: ['JavaScript', 'Sin backend', 'Repaso espaciado', 'IA opcional', 'GitHub Actions'],
+          es: { kind: 'Aplicación web · mentor de ciberseguridad', desc: 'Mentor gratuito y guiado para formarse en ciberseguridad: eliges especialidad y te dice qué estudiar cada día, con práctica en recursos reales, repaso activo y preparación de certificaciones.',
+                points: ['Diagnóstico estadístico de si estás listo para un examen', 'Funciona sin servidor ni cuenta: los datos se quedan en tu navegador', 'Contenido que se actualiza cada semana de forma automática'] },
+          en: { kind: 'Web app · cybersecurity mentor', desc: 'Free guided mentor for learning cybersecurity: pick a specialty and it tells you what to study each day, with practice on real resources, active recall and certification prep.',
+                points: ['Statistical diagnosis of whether you are ready for an exam', 'No server or account: your data stays in your browser', 'Content refreshed automatically every week'] } },
+        { icon: 'fa-solid fa-flag', title: 'Breaker x Fixer', repo: 'https://github.com/BreakerxFixer/breakerxfixer.github.io', live: 'https://breakerxfixer.online/',
+          tags: ['CTF', 'Writeups', 'JavaScript', 'Usuarios y ranking', 'Terminal de práctica'],
+          es: { kind: 'Plataforma de ciberseguridad', desc: 'Plataforma web para aprender ciberseguridad practicando: rutas ofensivas y defensivas, retos CTF, writeups de máquinas y recursos interactivos de terminal y scripting.',
+                points: ['Sistema de usuarios, puntuaciones, estadísticas y leaderboard', 'Laboratorios de reconocimiento, explotación controlada, hardening y análisis de logs', 'Sección propia para un concurso de Bash en clase'] },
+          en: { kind: 'Cybersecurity platform', desc: 'Web platform for learning cybersecurity hands-on: offensive and defensive paths, CTF challenges, machine writeups and interactive terminal and scripting resources.',
+                points: ['User accounts, scores, statistics and leaderboard', 'Labs on recon, controlled exploitation, hardening and log analysis', 'Dedicated section for an in-class Bash contest'] } }
+      ];
+      function renderStar() {
+        const grid = document.getElementById('star-grid'); if (!grid) return;
+        const lang = currentLang || 'en', es = lang === 'es';
+        grid.innerHTML = starProjects.map((p, i) => {
+          const t = p[lang] || p.es;
+          return `<article class="star-card">
+            <div class="star-head">
+              <div class="star-ic"><i class="${p.icon}"></i></div>
+              <div><div class="star-title">${escHtml(p.title)}</div><div class="star-kind">${escHtml(t.kind)}</div></div>
+              <div class="star-num">0${i + 1}</div>
+            </div>
+            <p class="star-desc">${escHtml(t.desc)}</p>
+            <ul class="star-points">${t.points.map(x => `<li>${escHtml(x)}</li>`).join('')}</ul>
+            <div class="skill-tags">${p.tags.map(x => `<span class="tag">${escHtml(x)}</span>`).join('')}</div>
+            <div class="star-links">
+              ${p.live ? `<a class="main" href="${p.live}" target="_blank" rel="noopener noreferrer">${es ? 'Ver en vivo' : 'View live'} ↗</a>` : ''}
+              <a class="${p.live ? '' : 'main'}" href="${p.repo}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> ${es ? 'Repositorio' : 'Repository'}</a>
+            </div>
+          </article>`;
+        }).join('');
+      }
+      renderStar();
+
+      // ── Progreso en vivo desde CiberRuta (data/ciberruta.json) ──
+      let crData = null;
+      function renderCiberRuta() {
+        const section = document.getElementById('cr-live'), box = document.getElementById('cr-box');
+        if (!section || !box || !crData || !Array.isArray(crData.modules)) return;
+        const es = (currentLang || 'en') === 'es';
+        const mods = crData.modules.filter(m => m && m.total > 0);
+        if (!mods.length) return;
+        const num = v => Math.max(0, Math.min(100, Math.round(+v || 0)));
+        const kpi = (value, label) => `<div class="cr-kpi"><b>${escHtml(value)}</b><span>${escHtml(label)}</span></div>`;
+        box.innerHTML = `<div class="cr-top">
+            ${kpi(num(crData.percent) + ' %', es ? 'Ruta completada' : 'Path completed')}
+            ${crData.sessions ? kpi(`${+crData.sessions.done || 0}/${+crData.sessions.total || 0}`, es ? 'Sesiones hechas' : 'Sessions done') : ''}
+            ${crData.level ? kpi((es ? 'Nivel ' : 'Level ') + (+crData.level || 1), es ? 'Repaso activo' : 'Active recall') : ''}
+            ${crData.specialty ? kpi(crData.specialty, es ? 'Especialidad' : 'Specialty') : ''}
+          </div>
+          <div class="cr-mods">${mods.map(m => `<div><div class="cr-mod-h"><span>${escHtml(m.t)}</span><em>${+m.done || 0}/${+m.total} · ${num(m.pct)} %</em></div><div class="cr-bar"><i style="width:${num(m.pct)}%"></i></div></div>`).join('')}</div>
+          <div class="cr-foot">${es ? 'Datos publicados desde' : 'Data published from'} <a href="https://kyyroxxx.github.io/ciberruta/" target="_blank" rel="noopener noreferrer">CiberRuta</a>${crData.updated ? ` · ${es ? 'actualizado el' : 'updated on'} ${escHtml(crData.updated)}` : ''}</div>`;
+        section.hidden = false;
+      }
+      fetch('data/ciberruta.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(data => { crData = data; renderCiberRuta(); }).catch(() => {});
+
       // ── Real-time Clock ──
     function updateClock() {
       const now = new Date();
@@ -2870,7 +3192,9 @@
       document.getElementById('tray-clock').textContent = timeStr;
       document.getElementById('widget-time').textContent = timeStr;
       document.getElementById('widget-date').textContent = dateStr;
+      const nd = document.getElementById('nav-date'); if (nd) nd.textContent = now.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + ' ' + timeStr;
     }
+    updateClock();
     setInterval(updateClock, 1000);
     // ── Simulated System Monitor ──
     function updateSysStats() {
@@ -2941,8 +3265,8 @@
         { owner: 'KyyroxxX', name: 'SentinelOps' },
         { owner: 'KyyroxxX', name: 'NetWatch' },
         { owner: 'KyyroxxX', name: 'ADForge' },
+        { owner: 'KyyroxxX', name: 'pretty-ssh' },
         { owner: 'KyyroxxX', name: 'CiberSecurity-Pentesting' },
-        { owner: 'BreakerxFixer', name: 'breakerxfixer.github.io' },
         { owner: 'KyyroxxX', name: 'KyyroxxX' }
       ];
       const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -2977,7 +3301,14 @@
         const excludedRepoNames = new Set([
           'breakerxfixerv2.github.io',
           'kyyroxx.github.io',
-          'kyyroxxx.github.io'
+          'kyyroxxx.github.io',
+          'i4mk1r0x',
+          'a-legendary-gift-awaits',
+          'damm-knowledgeops',
+          'cloud-proyect-weather-report',
+          'ciberruta',
+          'breakerxfixer.github.io',
+          'grafics'
         ]);
         const recent = repos
           .filter(repo =>
@@ -2999,6 +3330,11 @@
           ];
         }
         const projectDescriptions = {
+          'kyyroxxx/cloud-proyect-weather-report': 'Arquitectura cloud segmentada en AWS (eu-west-1) para una plataforma SaaS simulada: VPC, EC2, S3, hardening CIS, Fail2ban y UFW, SIEM Wazuh, NIDS Suricata y pipeline DevSecOps con Gitleaks, Semgrep, Trivy y Checkov.',
+          'kyyroxxx/ciberruta': 'CiberRuta: mentor de ciberseguridad gratuito y guiado. Ruta por especialidad, repaso espaciado, preparación de certificaciones con diagnóstico de nivel y mentor con IA opcional. Aplicación web sin backend.',
+          'kyyroxxx/pretty-ssh': 'Utilidad Python sin dependencias que estandariza el entorno SSH en hosts Linux remotos: TERM correcto, prompt de dos líneas con host e IPv4 y búsqueda de historial.',
+          'kyyroxxx/netwatch': 'Monitorización concurrente de hosts en Python: disponibilidad, latencia, pérdida de paquetes, histórico en SQLite, detección de caídas y recuperaciones y tests unitarios.',
+          'kyyroxxx/adforge': 'Laboratorio de Active Directory con automatización PowerShell: dominio, DNS, usuarios, grupos, OU y GPO, con auditoría y recomendaciones de hardening.',
           'kyyroxxx/sentinelops': 'Laboratorio reproducible de monitorización Linux con Docker Compose, Prometheus, Grafana y Node Exporter. Incluye métricas de host, dashboards provisionados y configuración endurecida.',
           'kyyroxxx/cibersecurity-pentesting': 'Repositorio de aprendizaje práctico en ciberseguridad: laboratorios autorizados, metodología de pentesting, seguridad web, redes y documentación técnica.',
           'breakerxfixer/breakerxfixer.github.io': 'Plataforma web de ciberseguridad con rutas ofensivas y defensivas, retos CTF, terminal de práctica, writeups y seguimiento de progreso.',
