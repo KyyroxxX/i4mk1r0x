@@ -1974,6 +1974,16 @@
     .github-project-img small { font:600 .68rem 'JetBrains Mono',monospace; letter-spacing:.12em; color:var(--text-dim); }
     .github-project-img:not(.has-preview) { min-height:0; height:auto; padding:1.2rem 1.7rem; }
     .github-project-img:not(.has-preview) > span { font-size:1.6rem; }
+    /* Más proyectos: tarjetas de la misma altura sin huecos; la que tiene captura va en horizontal */
+    .github-project { display:flex; flex-direction:column; }
+    .github-project .project-info { flex:1; display:flex; flex-direction:column; }
+    .github-project .project-link { margin-top:auto; align-self:flex-start; }
+    .github-project-img.has-preview { height:auto; min-height:170px; }
+    @media (min-width:760px) {
+      .github-project:has(.has-preview) { grid-column:span 2; flex-direction:row; }
+      .github-project:has(.has-preview) .github-project-img { width:46%; flex:none; min-height:0; }
+      .github-project:has(.has-preview) .project-info { flex:1; min-width:0; }
+    }
     .project-meta { display:flex; flex-wrap:wrap; gap:.65rem 1rem; margin:1rem 0; color:var(--text-dim); font-size:.78rem; }
     .project-meta span { display:inline-flex; align-items:center; gap:.35rem; }
     .project-meta i { color:var(--accent); }
