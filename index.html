@@ -3468,14 +3468,14 @@
       const data = Object.fromEntries(formData);
 
       try {
-        const response = await fetch('https://formspree.io/f/xwvavqak', {
-          method: 'POST',
-          body: JSON.stringify(data),
-          headers: {
-            'Accept': 'application/json',
-            'Content-Type': 'application/json'
-          }
-        });
+        // El mensaje sale por dos vías independientes: basta con que una lo entregue.
+        const post = (url, body) => fetch(url, { method: 'POST', body: JSON.stringify(body), headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' } });
+        const results = await Promise.allSettled([
+          post('https://formspree.io/f/xwvavqak', data),
+          post('https://formsubmit.co/ajax/kyrox3333@gmail.com', { ...data, _subject: 'Portfolio: mensaje de ' + (data.name || 'contacto'), _replyto: data.email, _template: 'table', _captcha: 'false' })
+        ]);
+        const delivered = results.filter(r => r.status === 'fulfilled' && r.value.ok);
+        const response = delivered[0] || (results.find(r => r.status === 'fulfilled') || {}).value || { ok: false, json: async () => ({}) };
 
         if (response.ok) {
           btn.textContent = es ? '✓ Enviado — Gracias' : '✓ Sent — Thank you';
