@@ -2393,7 +2393,7 @@
     </div>
   </section>
 
-  <!-- Progreso en vivo desde CiberRuta (data/ciberruta.json). Oculto hasta que exista el archivo. -->
+  <!-- Progreso en vivo desde CiberRuta (resumen público de la cuenta). Oculto hasta que haya datos. -->
   <section id="cr-live" hidden>
     <div class="section-label" data-i18n="cr_label">Live progress</div>
     <h2 class="section-title glitch-hover" data-i18n="cr_title">Lo que estoy estudiando</h2>
@@ -3189,27 +3189,37 @@
       }
       renderStar();
 
-      // ── Progreso en vivo desde CiberRuta (data/ciberruta.json) ──
+      // ── Progreso en vivo desde CiberRuta ──
       let crData = null;
       function renderCiberRuta() {
         const section = document.getElementById('cr-live'), box = document.getElementById('cr-box');
-        if (!section || !box || !crData || !Array.isArray(crData.modules)) return;
+        if (!section || !box || !crData) return;
         const es = (currentLang || 'en') === 'es';
-        const mods = crData.modules.filter(m => m && m.total > 0);
-        if (!mods.length) return;
+        const mods = (Array.isArray(crData.modules) ? crData.modules : []).filter(m => m && m.total > 0);
         const num = v => Math.max(0, Math.min(100, Math.round(+v || 0)));
         const kpi = (value, label) => `<div class="cr-kpi"><b>${escHtml(value)}</b><span>${escHtml(label)}</span></div>`;
         box.innerHTML = `<div class="cr-top">
             ${kpi(num(crData.percent) + ' %', es ? 'Ruta completada' : 'Path completed')}
-            ${crData.sessions ? kpi(`${+crData.sessions.done || 0}/${+crData.sessions.total || 0}`, es ? 'Sesiones hechas' : 'Sessions done') : ''}
+            ${crData.sessions ? kpi(`${+crData.sessions.done || 0}${+crData.sessions.total ? '/' + (+crData.sessions.total) : ''}`, es ? 'Sesiones hechas' : 'Sessions done') : ''}
             ${crData.level ? kpi((es ? 'Nivel ' : 'Level ') + (+crData.level || 1), es ? 'Repaso activo' : 'Active recall') : ''}
-            ${crData.specialty ? kpi(crData.specialty, es ? 'Especialidad' : 'Specialty') : ''}
+            ${crData.specialty ? kpi(crData.specialty, es ? 'Ruta' : 'Path') : ''}
+            ${crData.cases ? kpi(+crData.cases, es ? 'Casos prácticos' : 'Hands-on cases') : ''}
+            ${crData.streak ? kpi(+crData.streak, es ? 'Días seguidos' : 'Day streak') : ''}
           </div>
           <div class="cr-mods">${mods.map(m => `<div><div class="cr-mod-h"><span>${escHtml(m.t)}</span><em>${+m.done || 0}/${+m.total} · ${num(m.pct)} %</em></div><div class="cr-bar"><i style="width:${num(m.pct)}%"></i></div></div>`).join('')}</div>
           <div class="cr-foot">${es ? 'Datos publicados desde' : 'Data published from'} <a href="https://kyyroxxx.github.io/ciberruta/" target="_blank" rel="noopener noreferrer">CiberRuta</a>${crData.updated ? ` · ${es ? 'actualizado el' : 'updated on'} ${escHtml(crData.updated)}` : ''}</div>`;
         section.hidden = false;
       }
-      fetch('data/ciberruta.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(data => { crData = data; renderCiberRuta(); }).catch(() => {});
+      // Lee el resumen público de la cuenta (la misma de Breaker x Fixer): se actualiza solo, sin archivos ni tokens.
+      (() => {
+        const K = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFrZWlhanh5eW52cHliY3R4eHV2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYxMjgxODQsImV4cCI6MjA5MTcwNDE4NH0.JTeODgp_ho_XamO-2oR1h0HT-Sv-v9Fe2vpn4KFgOpE';
+        fetch('https://qkeiajxyynvpybctxxuv.supabase.co/rest/v1/ciberruta_public?select=*&username=ilike.k1r0x&limit=1', { headers: { apikey: K, Authorization: 'Bearer ' + K } })
+          .then(r => r.ok ? r.json() : []).then(rows => {
+            const d = rows && rows[0]; if (!d) return;
+            crData = { percent: d.percent, level: d.level, specialty: d.route, sessions: { done: d.sessions, total: d.sessions_total || 0 }, modules: d.modules || [], cases: d.cases, investigations: d.investigations, streak: d.streak, updated: String(d.updated_at || '').slice(0, 10) };
+            renderCiberRuta();
+          }).catch(() => {});
+      })();
 
       // ── Real-time Clock ──
     function updateClock() {
