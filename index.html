@@ -3468,14 +3468,12 @@
       const data = Object.fromEntries(formData);
 
       try {
-        const response = await fetch('https://formspree.io/f/xwvavqak', {
-          method: 'POST',
-          body: JSON.stringify(data),
-          headers: {
-            'Accept': 'application/json',
-            'Content-Type': 'application/json'
-          }
-        });
+        // El mensaje se entrega en dos buzones (Gmail y Proton). Basta con que uno lo acepte.
+        const post = url => fetch(url, { method: 'POST', body: JSON.stringify(data), headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(12000) });
+        const results = await Promise.allSettled(['https://formspree.io/f/xpqkqljg', 'https://formspree.io/f/xwvavqak'].map(post));
+        const answered = results.filter(r => r.status === 'fulfilled').map(r => r.value);
+        if (!answered.length) throw new Error('Sin respuesta del servicio de envío');
+        const response = answered.find(r => r.ok) || answered[0];
 
         if (response.ok) {
           btn.textContent = es ? '✓ Enviado — Gracias' : '✓ Sent — Thank you';
