@@ -3203,7 +3203,7 @@
         box.innerHTML = `<div class="cr-top">
             ${kpi(num(crData.percent) + ' %', es ? 'Ruta completada' : 'Path completed')}
             ${crData.sessions ? kpi(`${+crData.sessions.done || 0}${+crData.sessions.total ? '/' + (+crData.sessions.total) : ''}`, es ? 'Sesiones hechas' : 'Sessions done') : ''}
-            ${hours ? kpi(fh(hours), es ? 'Horas estudiadas' : 'Hours studied') : ''}
+            ${kpi(fh(hours), es ? 'Horas estudiadas' : 'Hours studied')}
             ${crData.level ? kpi((es ? 'Nivel ' : 'Level ') + (+crData.level || 1), es ? 'Repaso activo' : 'Active recall') : ''}
             ${crData.specialty ? kpi(crData.specialty, es ? 'Ruta' : 'Path') : ''}
             ${crData.cases ? kpi(+crData.cases, es ? 'Casos prácticos' : 'Hands-on cases') : ''}
